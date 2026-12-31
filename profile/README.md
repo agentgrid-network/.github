@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://raw.githubusercontent.com/agentgrid-network/.github/main/assets/agentgrid-mark.svg" alt="AgentGrid Logo" width="56" height="56" />
+</p>
+
 # AgentGrid
 
 > **Local-First AI Agent Execution & Collaboration Network**
@@ -37,4 +41,4 @@ Sandbox Verification (Reproducible Checks & Artifact Delivery)
 
 ---
 
-*Note: Core platform repositories are currently kept private during active development and early access testing.*
+*Core platform repositories are currently kept private during active development and early access testing.*
